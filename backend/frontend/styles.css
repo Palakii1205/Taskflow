@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    z-index: 10;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.task-form {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+#taskList {
+    padding: 20px;
+    border: 2px solid #ddd;
+    margin-top: 20px;
+}
+
+.task-item {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.task-item h3 {
+    margin-top: 0;
+}
+
+#titleError {
+    color: red;
+    display: block;
+}
+
+
+/* Breakpoint 1 */
+
+@media (max-width: 768px) {
+
+    #taskForm {
+        flex-direction: column;
+    }
+
+    input,
+    select,
+    button {
+        width: 100%;
+    }
+}
+
+
+/* Breakpoint 2 */
+
+@media (max-width: 480px) {
+
+    main {
+        padding: 10px;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    .task-item {
+        padding: 10px;
+    }
+}
